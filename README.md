@@ -17,7 +17,7 @@ I giochi e i loro testi originali sono commerciali e restano dei rispettivi prop
 
 | Gioco | Versione del gioco | Lingua | Pacchetto |
 | --- | --- | --- | --- |
-| Leisure Suit Larry in the Land of the Lounge Lizards (1987) | AGI 2.440 | Italiano | `lsl1-it-3.zip` |
+| Leisure Suit Larry in the Land of the Lounge Lizards (1987) | AGI 2.440 | Italiano | `lsl1-it-4.zip` |
 
 ## Come si installa
 
